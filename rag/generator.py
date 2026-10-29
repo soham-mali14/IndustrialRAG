@@ -1,5 +1,5 @@
 from __future__ import annotations
-
+from config.settings import DEFAULT_TOP_K
 from dataclasses import dataclass
 from typing import Optional
 
@@ -27,6 +27,7 @@ class RAGGenerator:
         self.pipeline = pipeline
         self.llm = llm or OllamaLLM()
 
+    
     def generate(
         self,
         query: str,
@@ -34,12 +35,25 @@ class RAGGenerator:
         similarity_threshold: float = 0.0,
         max_context_characters: int = 12000,
     ) -> GeneratedAnswer:
+        if not query or not query.strip():
+            raise ValueError("Query cannot be empty.")
+
+        effective_top_k = DEFAULT_TOP_K if top_k is None else top_k
+
+        if (
+            isinstance(effective_top_k, bool)
+            or not isinstance(effective_top_k, int)
+            or effective_top_k < 1
+        ):
+            raise ValueError("top_k must be an integer of at least 1.")
+
         result = self.pipeline.run(
             query=query,
-            top_k=top_k,
+            top_k=effective_top_k,
             similarity_threshold=similarity_threshold,
             max_context_characters=max_context_characters,
         )
+
         citations = build_citations(result.retrieved_chunks)
         prompt = build_prompt(
             query=result.query,
@@ -48,6 +62,7 @@ class RAGGenerator:
         )
         response: LLMResponse = self.llm.generate(prompt)
         raw_answer = response.text.strip()
+
         return GeneratedAnswer(
             query=result.query,
             answer=raw_answer,
@@ -58,3 +73,4 @@ class RAGGenerator:
             model=response.model,
             provider=response.provider,
         )
+
