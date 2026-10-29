@@ -1,0 +1,20 @@
+[
+  {
+    "chunk_id": "M001_manual-00001",
+    "document_name": "M001_manual.txt",
+    "page_number": 1,
+    "section": null,
+    "document_type": "txt",
+    "machine_id": "M001",
+    "text": "﻿Machine ID: M001\nMachine Name: Industrial Motor\nSection: Troubleshooting\nCommon Causes of Overheating\nAn industrial motor may overheat due to blocked ventilation,\nexcessive mechanical load, worn bearings, or poor lubrication.\nMaintenance Recommendations\nInspect ventilation openings regularly.\nCheck bearing condition and lubrication.\nAvoid operating the motor above its rated load.\nStop the motor if its temperature exceeds the manufacturer's limit.\nError Code E102\nE102 indicates a motor temperature warning in this sample manual.\nInspect cooling airflow and check the motor load before restarting."
+  },
+  {
+    "chunk_id": "M002_manual-00001",
+    "document_name": "M002_manual.txt",
+    "page_number": 1,
+    "section": null,
+    "document_type": "txt",
+    "machine_id": "M002",
+    "text": "﻿Machine ID: M002\nMachine Name: Industrial Pump\nSection: Troubleshooting\nCommon Causes of Overheating\nAn industrial pump may overheat due to blocked fluid flow,\ndry running, worn bearings, or excessive operating pressure.\nMaintenance Recommendations\nCheck fluid flow regularly.\nNever operate the pump without sufficient fluid.\nInspect bearings and monitor operating pressure."
+  }
+]

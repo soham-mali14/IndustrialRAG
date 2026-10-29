@@ -1,0 +1,20 @@
+﻿Machine ID: M001
+Machine Name: Industrial Motor
+Section: Troubleshooting
+
+Common Causes of Overheating
+
+An industrial motor may overheat due to blocked ventilation,
+excessive mechanical load, worn bearings, or poor lubrication.
+
+Maintenance Recommendations
+
+Inspect ventilation openings regularly.
+Check bearing condition and lubrication.
+Avoid operating the motor above its rated load.
+Stop the motor if its temperature exceeds the manufacturer's limit.
+
+Error Code E102
+
+E102 indicates a motor temperature warning in this sample manual.
+Inspect cooling airflow and check the motor load before restarting.

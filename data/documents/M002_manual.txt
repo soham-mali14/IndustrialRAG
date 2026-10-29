@@ -1,0 +1,14 @@
+﻿Machine ID: M002
+Machine Name: Industrial Pump
+Section: Troubleshooting
+
+Common Causes of Overheating
+
+An industrial pump may overheat due to blocked fluid flow,
+dry running, worn bearings, or excessive operating pressure.
+
+Maintenance Recommendations
+
+Check fluid flow regularly.
+Never operate the pump without sufficient fluid.
+Inspect bearings and monitor operating pressure.
